@@ -1,8 +1,9 @@
-# skills package (draft)
+# skills package
 
 This repository currently contains one Agent Skill:
 
-- `liblouis-braille` at `./liblouis-braille/`
+AI does a lot of things, but it does not know braille well. To solve that, use
+`/liblouis-braille/` - Braille translation using Liblouis
 
 ## Install examples
 
