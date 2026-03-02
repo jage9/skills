@@ -2,11 +2,9 @@
 
 This repository currently contains one Agent Skill:
 
-- `liblouis-braille` at `.agents/skills/liblouis-braille/`
+- `liblouis-braille` at `./liblouis-braille/`
 
-It is intended to be moved to `jage9/skills` later.
-
-## Install examples (after move)
+## Install examples
 
 ```bash
 # Install entire package
